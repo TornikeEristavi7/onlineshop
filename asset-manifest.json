@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/onlineshop/static/css/main.3c41f766.css",
+    "main.js": "/onlineshop/static/js/main.de404c20.js",
+    "static/js/453.44f6e7c2.chunk.js": "/onlineshop/static/js/453.44f6e7c2.chunk.js",
+    "static/media/headphones.jpg": "/onlineshop/static/media/headphones.056b797e194411233bb2.jpg",
+    "static/media/laptop.jpg": "/onlineshop/static/media/laptop.2d6b45b0d4acbaab4b89.jpg",
+    "static/media/iphone.jpg": "/onlineshop/static/media/iphone.569ad369abbecdb76c35.jpg",
+    "index.html": "/onlineshop/index.html",
+    "main.3c41f766.css.map": "/onlineshop/static/css/main.3c41f766.css.map",
+    "main.de404c20.js.map": "/onlineshop/static/js/main.de404c20.js.map",
+    "453.44f6e7c2.chunk.js.map": "/onlineshop/static/js/453.44f6e7c2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3c41f766.css",
+    "static/js/main.de404c20.js"
+  ]
+}
